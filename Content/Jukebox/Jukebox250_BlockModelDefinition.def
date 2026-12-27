@@ -1,0 +1,497 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2306",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2306"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Models.BlockModelComponentDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f70009",
+    "Model": "{G}7b3e91d4-5c2a-4f18-9a6d-3e84c1f70040",
+    "Dummies": {
+      "$DeltaEncoded": true,
+      "Keys": [
+        "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78041",
+        "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78042",
+        "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78043",
+        "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78044",
+        "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78045",
+        "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78046",
+        "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78047",
+        "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78048",
+        "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78002"
+      ],
+      "Changed": [
+        {
+          "Kind": "Insert",
+          "Index": 0,
+          "Value": {
+            "Name": "TerminalKey1",
+            "Transform": {
+              "Transform": {
+                "Position": {
+                  "X": -0.092,
+                  "Y": -0.328,
+                  "Z": -0.457
+                },
+                "Orientation": {
+                  "X": 0,
+                  "Y": 1,
+                  "Z": 0,
+                  "W": 0
+                }
+              },
+              "EulerHint": {
+                "X": 0,
+                "Y": 180,
+                "Z": 0
+              }
+            },
+            "Scale": {
+              "X": 0.054,
+              "Y": 0.035,
+              "Z": 0.045
+            },
+            "Type": "b15d441f-88d0-4722-a377-7adfd75579e7",
+            "SupportingFracture": null,
+            "HighlightSection": {
+              "Id": "Key1"
+            }
+          }
+        },
+        {
+          "Kind": "Insert",
+          "Index": 1,
+          "Value": {
+            "Name": "TerminalKey2",
+            "Transform": {
+              "Transform": {
+                "Position": {
+                  "X": -0.03,
+                  "Y": -0.328,
+                  "Z": -0.457
+                },
+                "Orientation": {
+                  "X": 0,
+                  "Y": 1,
+                  "Z": 0,
+                  "W": 0
+                }
+              },
+              "EulerHint": {
+                "X": 0,
+                "Y": 180,
+                "Z": 0
+              }
+            },
+            "Scale": {
+              "X": 0.054,
+              "Y": 0.035,
+              "Z": 0.045
+            },
+            "Type": "b15d441f-88d0-4722-a377-7adfd75579e7",
+            "SupportingFracture": null,
+            "HighlightSection": {
+              "Id": "Key2"
+            }
+          }
+        },
+        {
+          "Kind": "Insert",
+          "Index": 2,
+          "Value": {
+            "Name": "TerminalKey3",
+            "Transform": {
+              "Transform": {
+                "Position": {
+                  "X": 0.032,
+                  "Y": -0.328,
+                  "Z": -0.457
+                },
+                "Orientation": {
+                  "X": 0,
+                  "Y": 1,
+                  "Z": 0,
+                  "W": 0
+                }
+              },
+              "EulerHint": {
+                "X": 0,
+                "Y": 180,
+                "Z": 0
+              }
+            },
+            "Scale": {
+              "X": 0.054,
+              "Y": 0.035,
+              "Z": 0.045
+            },
+            "Type": "b15d441f-88d0-4722-a377-7adfd75579e7",
+            "SupportingFracture": null,
+            "HighlightSection": {
+              "Id": "Key3"
+            }
+          }
+        },
+        {
+          "Kind": "Insert",
+          "Index": 3,
+          "Value": {
+            "Name": "TerminalKey4",
+            "Transform": {
+              "Transform": {
+                "Position": {
+                  "X": 0.094,
+                  "Y": -0.328,
+                  "Z": -0.457
+                },
+                "Orientation": {
+                  "X": 0,
+                  "Y": 1,
+                  "Z": 0,
+                  "W": 0
+                }
+              },
+              "EulerHint": {
+                "X": 0,
+                "Y": 180,
+                "Z": 0
+              }
+            },
+            "Scale": {
+              "X": 0.054,
+              "Y": 0.035,
+              "Z": 0.045
+            },
+            "Type": "b15d441f-88d0-4722-a377-7adfd75579e7",
+            "SupportingFracture": null,
+            "HighlightSection": {
+              "Id": "Key4"
+            }
+          }
+        },
+        {
+          "Kind": "Insert",
+          "Index": 4,
+          "Value": {
+            "Name": "TerminalKey5",
+            "Transform": {
+              "Transform": {
+                "Position": {
+                  "X": 0.156,
+                  "Y": -0.328,
+                  "Z": -0.457
+                },
+                "Orientation": {
+                  "X": 0,
+                  "Y": 1,
+                  "Z": 0,
+                  "W": 0
+                }
+              },
+              "EulerHint": {
+                "X": 0,
+                "Y": 180,
+                "Z": 0
+              }
+            },
+            "Scale": {
+              "X": 0.054,
+              "Y": 0.035,
+              "Z": 0.045
+            },
+            "Type": "b15d441f-88d0-4722-a377-7adfd75579e7",
+            "SupportingFracture": null,
+            "HighlightSection": {
+              "Id": "Key5"
+            }
+          }
+        },
+        {
+          "Kind": "Insert",
+          "Index": 5,
+          "Value": {
+            "Name": "TerminalKey6",
+            "Transform": {
+              "Transform": {
+                "Position": {
+                  "X": 0.218,
+                  "Y": -0.328,
+                  "Z": -0.457
+                },
+                "Orientation": {
+                  "X": 0,
+                  "Y": 1,
+                  "Z": 0,
+                  "W": 0
+                }
+              },
+              "EulerHint": {
+                "X": 0,
+                "Y": 180,
+                "Z": 0
+              }
+            },
+            "Scale": {
+              "X": 0.054,
+              "Y": 0.035,
+              "Z": 0.045
+            },
+            "Type": "b15d441f-88d0-4722-a377-7adfd75579e7",
+            "SupportingFracture": null,
+            "HighlightSection": {
+              "Id": "Key6"
+            }
+          }
+        },
+        {
+          "Kind": "Insert",
+          "Index": 6,
+          "Value": {
+            "Name": "TerminalKey7",
+            "Transform": {
+              "Transform": {
+                "Position": {
+                  "X": 0.28,
+                  "Y": -0.328,
+                  "Z": -0.457
+                },
+                "Orientation": {
+                  "X": 0,
+                  "Y": 1,
+                  "Z": 0,
+                  "W": 0
+                }
+              },
+              "EulerHint": {
+                "X": 0,
+                "Y": 180,
+                "Z": 0
+              }
+            },
+            "Scale": {
+              "X": 0.054,
+              "Y": 0.035,
+              "Z": 0.045
+            },
+            "Type": "b15d441f-88d0-4722-a377-7adfd75579e7",
+            "SupportingFracture": null,
+            "HighlightSection": {
+              "Id": "Key7"
+            }
+          }
+        },
+        {
+          "Kind": "Insert",
+          "Index": 7,
+          "Value": {
+            "Name": "TerminalKey8",
+            "Transform": {
+              "Transform": {
+                "Position": {
+                  "X": 0.342,
+                  "Y": -0.328,
+                  "Z": -0.457
+                },
+                "Orientation": {
+                  "X": 0,
+                  "Y": 1,
+                  "Z": 0,
+                  "W": 0
+                }
+              },
+              "EulerHint": {
+                "X": 0,
+                "Y": 180,
+                "Z": 0
+              }
+            },
+            "Scale": {
+              "X": 0.054,
+              "Y": 0.035,
+              "Z": 0.045
+            },
+            "Type": "b15d441f-88d0-4722-a377-7adfd75579e7",
+            "SupportingFracture": null,
+            "HighlightSection": {
+              "Id": "Key8"
+            }
+          }
+        },
+        {
+          "Kind": "Insert",
+          "Index": 8,
+          "Value": {
+            "Name": "ParticleEffects",
+            "Transform": {
+              "Transform": {
+                "Position": {
+                  "X": 0.125,
+                  "Y": 0.125,
+                  "Z": 0.125
+                },
+                "Orientation": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0,
+                  "W": 1
+                }
+              },
+              "EulerHint": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            },
+            "Scale": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "Type": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a",
+            "SupportingFracture": null,
+            "HighlightSection": null
+          }
+        }
+      ],
+      "Removed": []
+    },
+    "FractureModel": "{G}7b3e91d4-5c2a-4f18-9a6d-3e84c1f70041",
+    "DamagedModel": "{G}7b3e91d4-5c2a-4f18-9a6d-3e84c1f70042",
+    "BuildProgressModels": [
+      {
+        "Key": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78010",
+        "Value": {
+          "BuildRatioLowerBound": 0,
+          "Model": "{G}7b3e91d4-5c2a-4f18-9a6d-3e84c1f70041",
+          "PartChanges": {
+            "_data": [
+              {
+                "Key": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78020",
+                "Value": {
+                  "MeshPart": "JukeboxBody",
+                  "ShowPart": false,
+                  "SetMaterial": null,
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              },
+              {
+                "Key": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78021",
+                "Value": {
+                  "MeshPart": "ClearGlass",
+                  "ShowPart": false,
+                  "SetMaterial": null,
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              },
+              {
+                "Key": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78022",
+                "Value": {
+                  "MeshPart": "JukeboxScreen",
+                  "ShowPart": false,
+                  "SetMaterial": null,
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              },
+              {
+                "Key": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78028",
+                "Value": {
+                  "MeshPart": "Scaffold-BrushedMetal",
+                  "ShowPart": null,
+                  "SetMaterial": "4050183d-1340-4643-b8b9-124981f2121d",
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "Key": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78011",
+        "Value": {
+          "BuildRatioLowerBound": 0.3,
+          "Model": null,
+          "PartChanges": {
+            "_data": [
+              {
+                "Key": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78030",
+                "Value": {
+                  "MeshPart": "Scaffold-BrushedMetal",
+                  "ShowPart": false,
+                  "SetMaterial": null,
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              },
+              {
+                "Key": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78031",
+                "Value": {
+                  "MeshPart": "JukeboxBody",
+                  "ShowPart": true,
+                  "SetMaterial": "03a61f23-40d5-48bf-9fed-f9df6540fdf3",
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              },
+              {
+                "Key": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78032",
+                "Value": {
+                  "MeshPart": "JukeboxScreen",
+                  "ShowPart": false,
+                  "SetMaterial": null,
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "Key": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78012",
+        "Value": {
+          "BuildRatioLowerBound": 0.6,
+          "Model": "{G}7b3e91d4-5c2a-4f18-9a6d-3e84c1f70040",
+          "PartChanges": {
+            "_data": [
+              {
+                "Key": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78038",
+                "Value": {
+                  "MeshPart": "ClearGlass",
+                  "ShowPart": false,
+                  "SetMaterial": null,
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              },
+              {
+                "Key": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78039",
+                "Value": {
+                  "MeshPart": "JukeboxScreen",
+                  "ShowPart": false,
+                  "SetMaterial": null,
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "Key": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78013",
+        "Value": {
+          "BuildRatioLowerBound": 0.85,
+          "Model": "{G}7b3e91d4-5c2a-4f18-9a6d-3e84c1f70040",
+          "PartChanges": {
+            "_data": []
+          }
+        }
+      }
+    ]
+  }
+}

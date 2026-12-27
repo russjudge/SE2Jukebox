@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f70001",
+    "Name": "Jukebox",
+    "Description": "Plays music: the game's own, the soundtrack of Space Engineers 1, and your own files, in random order. Choose the tracks, the volume and how far it carries on its Control page. It needs 1 kW. It stands at the back of its cell and attaches by its underside and its back.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78050",
+        "Value": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f70002"
+      }
+    ]
+  }
+}

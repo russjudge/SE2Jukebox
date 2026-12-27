@@ -1,0 +1,35 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2306",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2306"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Lcd.LcdMultiPanelDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "7b3e91d4-5c2a-4f18-9a6d-3e84c1f7000c",
+    "Surfaces": {
+      "$DeltaEncoded": true,
+      "Keys": [
+        "7b3e91d4-5c2a-4f18-9a6d-3e84c1f78060"
+      ],
+      "Changed": [
+        {
+          "Kind": "Insert",
+          "Index": 0,
+          "Value": {
+            "MeshPartName": "JukeboxScreen",
+            "Resolution": {
+              "X": 512,
+              "Y": 128
+            },
+            "DefaultScreenMaterial": "8a35c12c-0fb9-45fa-be7b-6d97cb624c75",
+            "AspectRatio": 4.0,
+            "UseOnlineTexture": true,
+            "DefaultDisplayName": "Now playing"
+          }
+        }
+      ],
+      "Removed": []
+    }
+  }
+}
